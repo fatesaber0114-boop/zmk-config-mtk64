@@ -48,41 +48,6 @@
             bindings = <&kp KP_NUMBER_0 &kp KP_NUMBER_0>;
             label = "WRITE00";
         };
-
-        HankakuHiddariKakko: HankakuHiddariKakko {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LEFT_PARENTHESIS &kp F10>;
-            label = "HANKAKUHIDDARIKAKKO";
-        };
-
-        HankakuMigiKakko: HankakuMigiKakko {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp RIGHT_PARENTHESIS &kp F10>;
-            label = "HANKAKUMIGIKAKKO";
-        };
-
-        HankakuParcent: HankakuParcent {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp PERCENT &kp F10>;
-            label = "HANKAKUPARCENT";
-        };
-
-        HankakuConma: HankakuConma {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp COMMA &kp F10>;
-            label = "HANKAKUCONMA";
-        };
-
-        HankakuEq: HankakuEq {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp EQUAL &kp F10>;
-            label = "HANKAKUEQ";
-        };
     };
 
     combos {
@@ -121,7 +86,7 @@
         layer_1 {
             display-name = "MUN";
             bindings = <
-&kp LC(X)  &HankakuHiddariKakko  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_SLASH  &kp LS(LC(F8))  &kp LC(PAGE_DOWN)  &kp LC(PAGE_UP)  &kp LC(MINUS)  &kp LC(LS(EQUAL))  &trans  &kp LC(C)  &HankakuMigiKakko  &kp KP_N4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_ASTERISK  &kp F8  &kp PG_UP  &kp UP_ARROW  &kp PG_DN  &kp LC(NUMBER_1)  &scrl_inv_tog  &kp LC(V)  &HankakuParcent  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_MINUS  &kp HOME  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp END  &aml_tog  &kp LC(LA(V))  &HankakuConma  &write00  &kp KP_NUMBER_0  &kp KP_DOT  &kp KP_PLUS  &HankakuEq  &mkp MB4  &mkp MB5  &mkp MB1  &mkp MB3  &mkp MB2  &trans  &cpi_inc  &kp F7  &kp F10  &trans  &trans  &trans  &trans  &trans  &cpi_dec  &kp F2  &kp F4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&kp LC(X)  &kp LEFT_PARENTHESIS  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_SLASH  &kp LS(LC(F8))  &kp LC(PAGE_DOWN)  &kp LC(PAGE_UP)  &kp LC(MINUS)  &kp LC(LS(EQUAL))  &trans  &kp LC(C)  &kp RIGHT_PARENTHESIS  &kp KP_N4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_ASTERISK  &kp F8  &kp PG_UP  &kp UP_ARROW  &kp PG_DN  &kp LC(NUMBER_1)  &scrl_inv_tog  &kp LC(V)  &kp PERCENT  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_MINUS  &kp HOME  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp END  &aml_tog  &kp LC(LA(V))  &kp COMMA  &write00  &kp KP_NUMBER_0  &kp KP_DOT  &kp KP_PLUS  &kp EQUAL  &mkp MB4  &mkp MB5  &mkp MB1  &mkp MB3  &mkp MB2  &trans  &cpi_inc  &kp F7  &kp F10  &trans  &trans  &trans  &trans  &trans  &cpi_dec  &kp F2  &kp F4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
             sensor-bindings =
